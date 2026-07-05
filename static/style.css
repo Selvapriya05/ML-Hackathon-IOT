@@ -1,0 +1,36 @@
+body {
+    font-family: Arial, sans-serif;
+    background-color: #f0f4f7;
+    text-align: center;
+    padding: 30px;
+}
+h1 {
+    color: #1f4e79;
+}
+form {
+    margin: 20px 0;
+}
+input[type="file"] {
+    padding: 10px;
+}
+button {
+    padding: 10px 20px;
+    background-color: #1f4e79;
+    color: white;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+}
+table {
+    width: 80%;
+    margin: 20px auto;
+    border-collapse: collapse;
+}
+th, td {
+    padding: 10px;
+    border: 1px solid #ccc;
+}
+th {
+    background-color: #1f4e79;
+    color: white;
+}
